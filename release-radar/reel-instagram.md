@@ -2,11 +2,11 @@
 
 Totale reel:
 
-- 📡 Release Radar: 28
-- 🎤 Concerti: 23
+- 📡 Release Radar: 30
+- 🎤 Concerti: 22
 - 📣 Lanci Concerti: 3
 
-Totale complessivo: 54 reel 🎬
+Totale complessivo: 56 reel 🎬
 
 ## 📡 Release Radar
 
@@ -35,48 +35,58 @@ Totale complessivo: 54 reel 🎬
 | 2026-03-20 | Fulci - Risorsero dalla tomba e fu l'apocalisse | [▶](https://www.instagram.com/festivalsbackpack/reel/DWGvdWlDT4c/) |
 | 2026-03-27 | Flea - Honora | [▶](https://www.instagram.com/viggiagram/reel/DWYp_p6jOB4/) |
 | 2026-04-03 | Angine De Potrine - Vol. 2 | [▶](https://www.instagram.com/viggiagram/reel/DWqc6sUjHiq/) |
-| 2026-04-10 | Amari - Le cose che voglio (Singolo) | [▶](https://www.instagram.com/viggiagram/reel/DWqc6sUjHiq/) |
-| 2026-05-08 | So Beast - Untouchable | [▶](https://www.instagram.com/p/DYFPS18s0qZ/) |
-| 2026-05-15 | Rareș - Sincero! | [▶](https://www.instagram.com/viggiagram/reel/DYWVRDpsqDr/) |
-| 2026-05-24 | Marco Fracasia - 4321Hz | [▶](https://www.instagram.com/p/DXgqFMGDCgn/) |
-| 2026-05-29 | Ministri - Canzoni d'ombra | [▶](https://www.instagram.com/viggiagram/reel/DY6x_oio-M4/) |
+| 2026-04-10 | Amari - Le cose che voglio | [▶](https://www.instagram.com/p/DW8k0u9jOw6/) |
+| 2026-04-17 | Cosmo - La fonte | [▶](https://www.instagram.com/p/DXOh9dDDD76/) |
+| 2026-04-24 | Marco Fracasia - 4321hz | [▶](https://www.instagram.com/p/DXOh9dDDD76/) |
+| 2026-05-01 | Kneecap - Fenian | [▶](https://www.instagram.com/viggiagram/reel/DXyrRvXsLox/) |
+| 2026-05-08| So Beat - Untouchable  | [▶](https://www.instagram.com/viggiagram/reel/DYFPS18s0qZ/) |
+| 2026-05-15| Rareş - Sincero!  | [▶](https://www.instagram.com/p/DYWVRDpsqDr/) |
+| 2026-05-22| Ministri - Canzoni Ombra   | [▶]() |
+
+---
 
 ## 🎤 Concerti
 
-| Data | Artista | Luogo | Reel |
-| --- | --- | --- | --- |
-| 2025-11-18 | Marie Davidson | Locomotiv Club | [▶](https://www.instagram.com/festivalsbackpack/reel/DROt3fSjZIZ/) |
-| 2026-03-20 | Danno | Estragon Club | [▶](https://www.instagram.com/p/DWf933XDOCi/) |
-| 2026-03-21 | Neoprimitvi | Locomotiv Club | [▶](https://www.instagram.com/viggiagram/reel/DWLtHDhjJtD/) |
-| 2026-03-22 | Neffa | Estragon Club | [▶](https://www.instagram.com/viggiagram/reel/DWOtywSjLQ_/) |
-| 2026-03-27 | Gee Whiz | Freakout Club | [▶](https://www.instagram.com/reels/DWbRCzRDKnZ/) |
-| 2026-04-14 | Tame Impala | Unipol Arena | [▶](https://www.instagram.com/p/DXF4lsCiJpk/) |
-| 2026-04-16 | Notwist | Locomotiv Club | [▶](https://www.instagram.com/p/DXMUkpqjD4_/) |
-| 2026-04-19 | Stormo Release Party | DAS | [▶](https://www.instagram.com/p/DXSmVQ7DEa1/) |
-| 2026-05-02 | Gentilesky | Freakout Club | [▶](https://www.instagram.com/p/DW1k2EqDFuP/) |
-| 2026-05-12 | Puma Blu | Locomotiv Club | [▶](https://www.instagram.com/viggiagram/reel/DYOTKX5oaBX/) |
-| 2026-05-15 | Brucherò nei pascoli | Covo Club | [▶](https://www.instagram.com/viggiagram/reel/DYaJb2XMKV5/) |
-| 2026-05-20 | Marco Castello | Estragon Club | [▶](https://www.instagram.com/viggiagram/reel/DYowBAFs_6A/) |
-| 2026-05-24 | Leeroy | Locomotiv Club | [▶](https://www.instagram.com/viggiagram/reel/DYwVsQtMcxn/) |
-| 2026-06-03 | Metallica | Stadio Renato Dall'Ara | [▶](https://www.instagram.com/festivalsbackpack/reel/DZJMREWC8fk/) |
-| 2026-06-12 | Primavera Sound Porto | Primavera Sound Porto | [▶](https://www.instagram.com/viggiagram/reel/DZkeZZsM-59/) |
-| 2026-06-16 | Kneecap | Sequoie Music Park | [▶](https://www.instagram.com/festivalsbackpack/reel/DaY35GRNxST/) |
-| 2026-06-20 | Oltre Festival | — | [▶](https://www.instagram.com/festivalsbackpack/reel/DaY35GRNxST/) |
-| 2026-07-04 | Idles | Sequoie Music Park | [▶](https://www.instagram.com/festivalsbackpack/reel/DaY35GRNxST/) |
-| 2026-07-08 | Caparezza | Sequoie Music Park | [▶](https://www.instagram.com/viggiagram/reel/DasRaBZswM6/) |
-| 2026-07-11 | Opeth | Sequoie Music Park | [▶](https://www.instagram.com/viggiagram/reel/DasRaBZswM6/) |
-| 2026-07-12 | I Cani | Bonsai Garden | [▶](https://www.instagram.com/viggiagram/reel/Daw1FrwMeOd/) |
-| 2026-07-18 | Tony Pitony | Sequoie Music Park | [▶](https://www.instagram.com/viggiagram/reel/Da-UZ_JsVLd/) |
+| Data       | Artista                                                  | Venue           | Reel |
+|------------|-----------------------------------------------------------|-----------------|------|
+| 2025-11-18 | Marie Davidson                                           | Locomotiv Club  | [▶](https://www.instagram.com/festivalsbackpack/reel/DROt3fSjZIZ/) |
+| 2026-03-21 | Neoprimitivi                                             | Locomotiv Club  | [▶](https://www.instagram.com/viggiagram/reel/DWLtHDhjJtD/) |
+| 2026-03-22 | Neffa                                                    | Estragon Club   | [▶](https://www.instagram.com/viggiagram/reel/DWOtywSjLQ_/) |
+| 2026-03-27 | Gee Whiz                                                 | Freakout Club   | [▶](https://www.instagram.com/reels/DWbRCzRDKnZ/) |
+| 2026-04-02 | Gentilesky                                               | Freakout Club   | [▶](https://www.instagram.com/p/DW1k2EqDFuP/) |
+| 2026-04-14 | Tame Impala                                              | Unipol Arena    | [▶](https://www.instagram.com/p/DXF4lsCiJpk/) |
+| 2026-04-18 | Stormo – "Sogni che invadono il cielo" Release Party     | DAS Bologna     | [▶](https://www.instagram.com/viggiagram/reel/DXSmVQ7DEa1/) |
+| 2026-05-11 | Puma Blue                                                | Locomotiv Club  | [▶](https://www.instagram.com/viggiagram/reel/DYOTKX5oaBX/) |
+| 2026-05-22 | Marco Castello                                           | Estragon Club   | [▶](https://www.instagram.com/viggiagram/reel/DYowBAFs_6A/) |
+| 2026-05-24 | Lleroy Antares, Cacao, Die Abete, Lucertulas e Rope | Locomotiv Club   | [▶](https://www.instagram.com/p/DYwVsQtMcxn/) |
+| 2026-06-03 | Metallica Pop Up Store                             | Dumbo             | [▶](https://www.instagram.com/p/DZHickatG7y/) |
+| 2026-06-04 | Metallica + Gojira + Knocked Loose                 | Stadio Renato Dall'Ara | [▶](https://www.instagram.com/p/DZJMREWC8fk/) |
+| 2026-06-11 | Primavera Sound Porto                              | Porto             | [▶](https://www.instagram.com/viggiagram/reel/DZkeZZsM-59/) |
+| 2026-06-16 | Kaos One & Egreen + Kneecap @ Sequoie Music Park   | Parco delle Caserme Rosse | [▶](https://www.instagram.com/p/DZrwhzWs-1e/) |
+| 2026-06-18 | Oltre Festival                                     | Parco delle Caserme Rosse | [▶](https://www.instagram.com/viggiagram/reel/DZ5t92fMgf0/) |
+| 2026-07-04 | Idles @ Sequoie Music Park                         | Parco delle Caserme Rosse | [▶](https://www.instagram.com/p/DaY35GRNxST/) |
+| 2026-07-07 | Caparezza @ Sequoie Music Park                     | Parco delle Caserme Rosse | [▶](https://www.instagram.com/p/DaiWmWdsaCD/) |
+| 2026-07-11 | Blood Incantation + Opeth @ Sequoie Music Park     | Parco delle Caserme Rosse | [▶](https://www.instagram.com/p/DasRaBZswM6/) |
+| 2026-07-12 | Neoprimitivi + I Cani @ Bonsai Garden               | Parco delle Caserme Rosse | [▶](https://www.instagram.com/p/Daw1FrwMeOd/) |
+| 2026-07-16 | Elio e le storie tese @ Bonsai Garden               | Parco delle Caserme Rosse | [▶](https://www.instagram.com/p/Da4wVVMsaie/) |
+| 2026-07-18 | Tony Pitony @ Sequoie Music Park                   | Parco delle Caserme Rosse | [▶](https://www.instagram.com/p/Da-UZ_JsVLd/) |
+| 2026-07-22 | Ministri @ Ferrara Sotto le Stelle                 | Cortile del Castello Estense | [▶](https://www.instagram.com/p/DbIj_hssaDq/) |
+
+---
 
 ## 📣 Lanci Concerti
 
 | Data | Artista | Reel |
-| --- | --- | --- |
-| 2025-11 | Marie Davidson | [▶](https://www.instagram.com/festivalsbackpack/reel/DQ7XtwNjRuK/) |
-| 2025-11 | Ekkstacy | [▶](https://www.instagram.com/festivalsbackpack/reel/DRrRD20DY9-/) |
-| 2026-04-16 | Notwist | [▶](https://www.instagram.com/viggiagram/reel/DXMUkpqjD4_/) |
+|------|---------|------|
+| 2025-11-18 | Marie Davidson | Locomotiv Club | [▶](https://www.instagram.com/festivalsbackpack/reel/DQ7XtwNjRuK/) |
+| 2025-12-01 | Ekkstacy | Locomotiv Club | [▶](https://www.instagram.com/festivalsbackpack/reel/DRrRD20DY9-/) |
+| 2026-04-16 |Notwist | Locomotiv Club [▶]() |
 
-## Backstage
+
+## Rassegne
+
+| Eufonica 2026 | [▶]https://www.instagram.com/p/DYcCuuMt1xa/) |
+
 
 | Data | Evento | Reel |
 | --- | --- | --- |
