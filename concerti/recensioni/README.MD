@@ -40,3 +40,6 @@ Questa cartella raccoglie le recensioni dei concerti a cui ho partecipato nel te
 - [Robot Festival 2025 @ Dumbo](./Robot%20Festival%202025%20%40%20Dumbo.md)
 - [Roger Waters @ Unipol Arena](./Roger%20Waters%20%40%20Unipol%20Arena.md)
 - [The Zen Circus @ Teatro Duse](./The%20Zen%20Circus%20%40%20Teatro%20Duse.md)
+- [Gazebo Penguins + Rude + Cinnø @ Locomotiv Club](https://www.festivalsbackpack.it/gazebo-penguins-locomotiv-bologna-rude-cinno/)
+- [Mark Guiliana @ Locomotiv Club](https://www.festivalsbackpack.it/mark-guiliana-locomotiv-bologna/)
+- [Corto Alto @ Locomotiv Club](https://www.festivalsbackpack.it/corto-alto-locomotiv-bologna/)
