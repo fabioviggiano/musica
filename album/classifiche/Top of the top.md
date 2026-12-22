@@ -28,4 +28,4 @@ In questa cartella troverai i miei album preferiti, divisi tra **Internazionale*
 
 ---
 
-⬅️ **[Torna alla sezione Album](../album/README.md)**
+⬅️ **[Torna alla sezione Album](../README.md)**

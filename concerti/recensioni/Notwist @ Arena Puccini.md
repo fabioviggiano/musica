@@ -1,5 +1,5 @@
 # Notwist 
-#### 01/01/1990
+#### 20/09/2021
 ## Arena Puccini, Bologna
 
 L’edizione 2021 della rassegna estiva **Sunshine Superheroes** stava volgendo al termine, e gli ultimi artisti del ricco cartellone si preparavano a chiudere le serate sull'Arena Puccini. Di lunedì sera, tra un clima incerto e un probabile acquazzone, mi sono diretto al dopolavoro ferroviario, pronto a godermi un concerto in solitudine.  
