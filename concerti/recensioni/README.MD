@@ -26,6 +26,7 @@ Questa cartella raccoglie le recensioni dei concerti a cui ho partecipato nel te
 - [2025.10.11 - Robot Festival 2025 @ Dumbo](./Robot%20Festival%202025%20%40%20Dumbo.md)
 - [2025.12.04 - Dada' @ Locomotiv Club](./2025.12.04%20-%20Dada%27%20%40%20Locomotiv%20Club.md)
 - [2026.03.22 - Neffa @ Estragon Club](./2026.03.22%20%20-%20Neffa%20at%20Estragon%20Club.md)
+- [2026.04.16 - The Notwist @ Locomotiv Club](./2026.04.16%20-%20The%20Notwist%20%40%20Locomotiv%20Club.md)
 - [2026.05.11 - Puma Blue @ Locomotiv Club](./2026.05.11%20-%20Puma%20Blue%20%40%20Locomotiv%20Club.md)
 - [2026.05.15 - Brucherò nei Pascoli + Tersø @ Covo Club](./2026.05.15%20-%20Brucher%C3%B2%20nei%20Pascoli%20%2B%20Ters%C3%B8%20%40%20Covo%20Club.md)
 - [2026.05.20 - Marco Castello @ Estragon Club](./2026.05.20%20-%20Marco%20Castello%20%40%20Estragon%20Club.md)
@@ -51,7 +52,3 @@ Questa cartella raccoglie le recensioni dei concerti a cui ho partecipato nel te
 - [2026.12.02 - Napalm Death + Master @ Estragon Club](./2026.12.02%20-%20Napalm%20Death%20%2B%20Master%20%40%20Estragon%20Club.md)
 - [2026.12.11 - Barezzi Festival - Beyond All Return + Sleaford Mods @ Teatro Regio](./2026.12.11%20-%20Barezzi%20Festival%20-%20Beyond%20All%20Return%20%2B%20Sleaford%20Mods%20%40%20Teatro%20Regio.md)
 - [2026.12.18 - Gazebo Penguins + Rude Cinno @ Locomotiv Club](./2026.12.18%20-%20Gazebo%20Penguins%20%2B%20Rude%20Cinno%20%40%20Locomotiv%20Club.md)
-
-### 🔗 Su FestivalsBackPack.it (testo da importare)
-
-- [2026.04.16 - The Notwist @ Locomotiv Club](https://www.festivalsbackpack.it/the-notwist-express-festival/)

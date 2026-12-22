@@ -61,7 +61,7 @@ Questo file è l'elenco riepilogativo di tutti i concerti e gli eventi live viss
 | **Neffa** | Estragon Club | 2026.03.22 | - | [📖 Leggi](./concerti/recensioni/2026.03.22%20%20-%20Neffa%20at%20Estragon%20Club.md) |
 | **Nerissima Serpe** | Locomotiv Club | 2026.10.23 | - | [📖 Leggi](./concerti/recensioni/2026.10.23%20-%20Nerissima%20Serpe%20%40%20Locomotiv%20Club.md) |
 | **Notwist** | Arena Puccini | 2021.09.20 | - | [📖 Leggi](./concerti/recensioni/Notwist%20%40%20Arena%20Puccini.md) |
-| **The Notwist** | Locomotiv Club | 2026.04.16 | - | [🔗 Sito](https://www.festivalsbackpack.it/the-notwist-express-festival/) |
+| **The Notwist** | Locomotiv Club | 2026.04.16 | - | [📖 Leggi](./concerti/recensioni/2026.04.16%20-%20The%20Notwist%20%40%20Locomotiv%20Club.md) |
 | **Oltre Festival** | Parco delle Caserme Rosse | 2026.06.20 | - | [📖 Leggi](./concerti/recensioni/2026.06.20%20-%20Oltre%20Festival%20%40%20Parco%20delle%20Caserme%20Rosse.md) |
 | **Opeth** | Sequoie Music Park | 2026.07.11 | - | [📖 Leggi](./concerti/recensioni/2026.07.11%20-%20Opeth%20%40%20Sequoie%20Music%20Park.md) |
 | **P38** | Pontelungo | - | - | da completare |
