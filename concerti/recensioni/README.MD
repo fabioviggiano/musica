@@ -47,6 +47,7 @@ Questa cartella raccoglie le recensioni dei concerti a cui ho partecipato nel te
 - [2026.11.21 - Amari (intervista) @ Baumhaus](./2026.11.21%20-%20Amari%20%28intervista%29%20%40%20Baumhaus.md)
 - [2026.12.02 - Napalm Death + Master @ Estragon Club](./2026.12.02%20-%20Napalm%20Death%20%2B%20Master%20%40%20Estragon%20Club.md)
 - [2026.12.11 - Barezzi Festival - Beyond All Return + Sleaford Mods @ Teatro Regio](./2026.12.11%20-%20Barezzi%20Festival%20-%20Beyond%20All%20Return%20%2B%20Sleaford%20Mods%20%40%20Teatro%20Regio.md)
+- [2026.12.18 - Gazebo Penguins + Rude Cinno @ Locomotiv Club](./2026.12.18%20-%20Gazebo%20Penguins%20%2B%20Rude%20Cinno%20%40%20Locomotiv%20Club.md)
 
 ### 🔗 Su FestivalsBackPack.it (testo da importare)
 
@@ -54,4 +55,3 @@ Questa cartella raccoglie le recensioni dei concerti a cui ho partecipato nel te
 - [2026.05.15 - Brucherò nei Pascoli + Tersø @ Covo Club](https://www.festivalsbackpack.it/bruchero-nei-pascoli-terso-covo/)
 - [2026.07.12 - I Cani @ Bonsai Garden](https://www.festivalsbackpack.it/colonna-sonora-di-un-millenial-i-cani-al-bonsai-garden/)
 - [2026.11.10 - Mark Guiliana @ Locomotiv Club](https://www.festivalsbackpack.it/mark-guiliana-locomotiv-bologna/)
-- [2026.12.18 - Gazebo Penguins + Rude Cinno @ Locomotiv Club](https://www.festivalsbackpack.it/gazebo-penguins-locomotiv-bologna-rude-cinno/)

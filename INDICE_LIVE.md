@@ -42,7 +42,7 @@ Questo file è l'elenco riepilogativo di tutti i concerti e gli eventi live viss
 | **Dada'** | Locomotiv Club | 2025.12.04 | - | [📖 Leggi](./concerti/recensioni/2025.12.04%20-%20Dada%27%20%40%20Locomotiv%20Club.md) |
 | **Elio e le Storie Tese** | Bonsai Garden | 2026.07.16 | - | [📖 Leggi](./concerti/recensioni/2026.07.16%20-%20Elio%20e%20le%20Storie%20Tese%20%40%20Bonsai%20Garden.md) |
 | **Fabri Fibra** | Sequoie Music Park | 2025.07.10 | - | [📖 Leggi](./concerti/recensioni/2025.07.10%20-%20Fabri%20Fibra%20%40%20Sequoie%20Music%20Park.md) |
-| **Gazebo Penguins + Rude Cinno** | Locomotiv Club | 2026.12.18 | - | [🔗 Sito](https://www.festivalsbackpack.it/gazebo-penguins-locomotiv-bologna-rude-cinno/) |
+| **Gazebo Penguins + Rude Cinno** | Locomotiv Club | 2026.12.18 | - | [📖 Leggi](./concerti/recensioni/2026.12.18%20-%20Gazebo%20Penguins%20%2B%20Rude%20Cinno%20%40%20Locomotiv%20Club.md) |
 | **Gemini Festival 2024 - Giorno 1** | Dumbo | 2024.05.16 | - | [📖 Leggi](./concerti/recensioni/2024.05.16%20-%20Gemini%20Festival%202024%20-%20Giorno%201%20%40%20Dumbo%20.md) |
 | **Gemini Festival 2025 - Giorno 1** | Dumbo | 2025.05.16 | - | [📖 Leggi](./concerti/recensioni/2025.05.16%20-%20Gemini%20Festival%202025%20-%20Giorno%201%20%40%20Dumbo.md) |
 | **Gogol Bordello + Split Dogs** | Estragon Club | 2025.10.04 | - | [📖 Leggi](./concerti/recensioni/2025.10.04%20-%20Gogol%20Bordello%20%2B%20Split%20Dogs%20%40%20Estragon%20Club.md) |
