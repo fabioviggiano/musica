@@ -44,6 +44,7 @@ Questa cartella raccoglie le recensioni dei concerti a cui ho partecipato nel te
 - [2026.10.09 - NASTY WORK @ Locomotiv Club](./2026.10.09%20-%20NASTY%20WORK%20%40%20Locomotiv%20Club.md)
 - [2026.10.23 - Nerissima Serpe @ Locomotiv Club](./2026.10.23%20-%20Nerissima%20Serpe%20%40%20Locomotiv%20Club.md)
 - [2026.10.28 - corto.alto @ Locomotiv Club](./2026.10.28%20-%20corto.alto%20%40%20Locomotiv%20Club.md)
+- [2026.11.10 - Mark Guiliana @ Locomotiv Club](./2026.11.10%20-%20Mark%20Guiliana%20%40%20Locomotiv%20Club.md)
 - [2026.11.13 - The Molotovs @ Locomotiv Club](./2026.11.13%20-%20The%20Molotovs%20%40%20Locomotiv%20Club.md)
 - [2026.11.15 - Tito & Tarantula @ Locomotiv Club](./2026.11.15%20-%20Tito%20%26%20Tarantula%20%40%20Locomotiv%20Club.md)
 - [2026.11.21 - Amari (intervista) @ Baumhaus](./2026.11.21%20-%20Amari%20%28intervista%29%20%40%20Baumhaus.md)
@@ -54,4 +55,3 @@ Questa cartella raccoglie le recensioni dei concerti a cui ho partecipato nel te
 ### 🔗 Su FestivalsBackPack.it (testo da importare)
 
 - [2026.04.16 - The Notwist @ Locomotiv Club](https://www.festivalsbackpack.it/the-notwist-express-festival/)
-- [2026.11.10 - Mark Guiliana @ Locomotiv Club](https://www.festivalsbackpack.it/mark-guiliana-locomotiv-bologna/)

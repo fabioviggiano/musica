@@ -52,7 +52,7 @@ Questo file è l'elenco riepilogativo di tutti i concerti e gli eventi live viss
 | **La Niña** | Dumbo | 2025.07.04 | - | [📖 Leggi](./concerti/recensioni/2025.07.04%20-%20La%20Ni%C3%B1a%20%40%20Dumbo.md) |
 | **Lleroy XV** | Locomotiv Club | 2026.05.24 | - | [📖 Leggi](./concerti/recensioni/2026.05.24%20-%20Lleroy%20XV%20%40%20Locomotiv%20Club.md) |
 | **Marco Castello** | Estragon Club | 2026.05.20 | - | [📖 Leggi](./concerti/recensioni/2026.05.20%20-%20Marco%20Castello%20%40%20Estragon%20Club.md) |
-| **Mark Guiliana** | Locomotiv Club | 2026.11.10 | - | [🔗 Sito](https://www.festivalsbackpack.it/mark-guiliana-locomotiv-bologna/) |
+| **Mark Guiliana** | Locomotiv Club | 2026.11.10 | - | [📖 Leggi](./concerti/recensioni/2026.11.10%20-%20Mark%20Guiliana%20%40%20Locomotiv%20Club.md) |
 | **Ministri** | Ferrara Sotto Le Stelle | 2026.07.22 | - | [📖 Leggi](./concerti/recensioni/2026.07.22%20-%20Ministri%20%40%20Ferrara%20Sotto%20Le%20Stelle.md) |
 | **The Molotovs** | Locomotiv Club | 2026.11.13 | - | [📖 Leggi](./concerti/recensioni/2026.11.13%20-%20The%20Molotovs%20%40%20Locomotiv%20Club.md) |
 | **MonoNeon X Bologna Jazz Festival** | Locomotiv Club | 2024.11.16 | - | [📖 Leggi](./concerti/recensioni/MonoNeon%20X%20Bologna%20Jazz%20Festival%20%40%20Locomotiv%20Club.md) |
