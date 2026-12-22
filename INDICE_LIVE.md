@@ -31,7 +31,7 @@ Questo file è l'elenco riepilogativo di tutti i concerti e gli eventi live viss
 | **Alice Cooper** | Sequoie Music Park | 2025.07.08 | - | [📖 Leggi](./concerti/recensioni/2025.07.08%20-%20Alice%20Cooper%20at%20Sequoie%20Music%20Park.md) |
 | **Amari (intervista)** | Baumhaus | 2026.11.21 | - | [📖 Leggi](./concerti/recensioni/2026.11.21%20-%20Amari%20%28intervista%29%20%40%20Baumhaus.md) |
 | **Barezzi Festival - Beyond All Return + Sleaford Mods** | Teatro Regio | 2026.12.11 | - | [📖 Leggi](./concerti/recensioni/2026.12.11%20-%20Barezzi%20Festival%20-%20Beyond%20All%20Return%20%2B%20Sleaford%20Mods%20%40%20Teatro%20Regio.md) |
-| **Brucherò nei Pascoli + Tersø** | Covo Club | 2026.05.15 | - | [🔗 Sito](https://www.festivalsbackpack.it/bruchero-nei-pascoli-terso-covo/) |
+| **Brucherò nei Pascoli + Tersø** | Covo Club | 2026.05.15 | - | [📖 Leggi](./concerti/recensioni/2026.05.15%20-%20Brucher%C3%B2%20nei%20Pascoli%20%2B%20Ters%C3%B8%20%40%20Covo%20Club.md) |
 | **C+C=Maxigross** | Covo Club | 2025.04.12 | - | [📖 Leggi](./concerti/recensioni/2025.04.12%20-%20C%2BC%3DMaxigross%20%40%20Covo%20Club.md) |
 | **Calcutta** | Unipol Arena | 2023.12.03 | - | [📖 Leggi](./concerti/recensioni/Calcutta%20%40%20Unipol%20Arena.md) |
 | **CCCP** | Astra Kulturhaus - Berlin | 2024.02.24 | - | [📖 Leggi](./concerti/recensioni/2024.02.24%20-%20CCCP%20%40%20Astra%20Kulturhaus%20-%20Berlin.md) |
@@ -46,7 +46,7 @@ Questo file è l'elenco riepilogativo di tutti i concerti e gli eventi live viss
 | **Gemini Festival 2024 - Giorno 1** | Dumbo | 2024.05.16 | - | [📖 Leggi](./concerti/recensioni/2024.05.16%20-%20Gemini%20Festival%202024%20-%20Giorno%201%20%40%20Dumbo%20.md) |
 | **Gemini Festival 2025 - Giorno 1** | Dumbo | 2025.05.16 | - | [📖 Leggi](./concerti/recensioni/2025.05.16%20-%20Gemini%20Festival%202025%20-%20Giorno%201%20%40%20Dumbo.md) |
 | **Gogol Bordello + Split Dogs** | Estragon Club | 2025.10.04 | - | [📖 Leggi](./concerti/recensioni/2025.10.04%20-%20Gogol%20Bordello%20%2B%20Split%20Dogs%20%40%20Estragon%20Club.md) |
-| **I Cani** | Bonsai Garden | 2026.07.12 | - | [🔗 Sito](https://www.festivalsbackpack.it/colonna-sonora-di-un-millenial-i-cani-al-bonsai-garden/) |
+| **I Cani** | Bonsai Garden | 2026.07.12 | - | [📖 Leggi](./concerti/recensioni/2026.07.12%20-%20I%20Cani%20%40%20Bonsai%20Garden.md) |
 | **IDLES** | Sequoie Music Park | 2026.07.04 | - | [📖 Leggi](./concerti/recensioni/2026.07.04%20-%20IDLES%20%40%20Sequoie%20Music%20Park.md) |
 | **Kneecap** | Sequoie Music Park | 2026.06.16 | - | [📖 Leggi](./concerti/recensioni/2026.06.16%20-%20Kneecap%20%40%20Sequoie%20Music%20Park.md) |
 | **La Niña** | Dumbo | 2025.07.04 | - | [📖 Leggi](./concerti/recensioni/2025.07.04%20-%20La%20Ni%C3%B1a%20%40%20Dumbo.md) |
