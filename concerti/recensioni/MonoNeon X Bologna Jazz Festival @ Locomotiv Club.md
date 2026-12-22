@@ -1,5 +1,5 @@
 # MonoNeon X Bologna Jazz Festival
-#### 2024
+#### 16/11/2024
 ## Locomotiv Club, Bologna
 
 Le mura rosse del **Locomotiv Club**, in occasione del **Bologna Jazz Festival 2024**, hanno accolto **MonoNeon**, bassista e musicista sperimentale statunitense noto per essere stato uno degli ultimi artisti a collaborare con **Prince** e per la sua fortissima presenza scenica.

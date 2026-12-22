@@ -28,7 +28,7 @@ Ho organizzato i contenuti in cartelle tematiche per facilitare la navigazione:
 *   📂 **[`/album`](./album)** — Recensioni di dischi, EP e nuove uscite.
 *   🎫 **[`/concerti`](./concerti)** — Reportage e recensioni dei concerti dal vivo.
 *   🎤 **[`/eventi-stampa`](./eventi-stampa)** — Appunti, dichiarazioni e articoli da conferenze stampa o eventi di settore.
-*   🎧 **[`/ascolti`](./album/ascolti-2026.md)** — Il mio diario di ascolto (cosa bolle nelle mie cuffie in periodi specifici).
+*   🎧 **[`/ascolti`](./album/ascolti/2026.md)** — Il mio diario di ascolto (cosa bolle nelle mie cuffie in periodi specifici).
 *   🍿 **[`/extra`](./extra)** — Contenuti off-topic: recensioni di film, serie TV, spettacoli e appuntamenti culturali.
 
 ## 🧭 Indici Rapidi

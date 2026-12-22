@@ -1,5 +1,5 @@
 # Calcutta
-#### 01/01/1990
+#### 03/12/2023
 ## Unipol Arena, Casalecchio di Reno (BO)
 
 **25 brani**, un’ora e mezza di musica e karaoke collettivo. Una band superlativa accompagna un **Edoardo** ormai più che consapevole del proprio successo e del ruolo centrale che occupa nella scena musicale italiana.

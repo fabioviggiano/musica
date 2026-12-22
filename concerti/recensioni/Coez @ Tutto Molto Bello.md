@@ -1,5 +1,5 @@
 #  Coez all’Arena Puccini  
-#### 01/01/1900
+#### 03/09/2017
 ## Arena Puccini, Bologna
 
 Con l’arrivo dell’**autunno** riprende la stagione eventistica in molte grandi città. A Bologna, da qualche anno, il calcio d’inizio spetta al **“Tutto Molto Bello”**, torneo di calcetto riservato alle etichette discografiche: squadre composte da chi, nel resto dell’anno, muove e tesse le trame dell’intricato mondo musicale italiano.  

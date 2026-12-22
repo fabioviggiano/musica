@@ -1,5 +1,5 @@
 # C’Mon Tigre
-#### 01/01/1990
+#### 30/11/2019
 ## Locomotiv Club, Bologna
 
 Nel 2006, l'**UNESCO** ha insignito Bologna del riconoscimento **“Città creativa della musica”**. Le ragioni sono sia storiche, grazie alla sua ricca e vasta tradizione musicale, sia legate al presente: tra i portici della città si celano un’infinità di artisti più o meno noti e una scena musicale in continua fibrillazione.
